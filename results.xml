@@ -1,0 +1,186 @@
+<testsuites id="" name="" tests="6" failures="3" skipped="1" errors="0" time="62.419434">
+<testsuite name="assertions.spec.ts" timestamp="2026-01-03T03:41:04.075Z" hostname="chromium" tests="2" failures="1" skipped="1" time="35.502" errors="0">
+<testcase name="sample test" classname="assertions.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="GetByRole booking.com" classname="assertions.spec.ts" time="35.502">
+<failure message="assertions.spec.ts:17:5 GetByRole booking.com" type="FAILURE">
+<![CDATA[  [chromium] › assertions.spec.ts:17:5 › GetByRole booking.com ─────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Where are you going?')
+
+
+      22 |     await page.getByRole('link', { name: 'List your property', exact: true }).nth(1).click();
+      23 |
+    > 24 |     await page.getByPlaceholder('Where are you going?').click();
+         |                                                         ^
+      25 |
+      26 |     await page.getByPlaceholder('Where are you going?').fill('New York');
+      27 |     await page.getByRole('button', { name: 'Search' }).click();
+        at C:\Users\admin\Desktop\Playwright\ProjectZ\tests\assertions.spec.ts:24:57
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\assertions-GetByRole-booking-com-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\assertions-GetByRole-booking-com-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\assertions-GetByRole-booking-com-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\assertions-GetByRole-booking-com-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\assertions-GetByRole-booking-com-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\assertions-GetByRole-booking-com-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\assertions-GetByRole-booking-com-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\assertions-GetByRole-booking-com-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\assertions-GetByRole-booking-com-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="example.spec.ts" timestamp="2026-01-03T03:41:04.075Z" hostname="chromium" tests="2" failures="0" skipped="0" time="13.021" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="4.47">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\example-has-title-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\example-has-title-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\example-has-title-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="8.551">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\example-get-started-link-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\example-get-started-link-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\example-get-started-link-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="locators.spec.ts" timestamp="2026-01-03T03:41:04.075Z" hostname="chromium" tests="2" failures="2" skipped="0" time="46.881" errors="0">
+<testcase name="test" classname="locators.spec.ts" time="32.288">
+<failure message="locators.spec.ts:3:5 test" type="FAILURE">
+<![CDATA[  [chromium] › locators.spec.ts:3:5 › test ─────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('link', { name: 'List your property', exact: true })
+
+
+       5 |   
+       6 |   await page.getByRole('textbox', { name: 'First Name' }).click();
+    >  7 |     await page.getByRole('link', { name: 'List your property', exact: true }).click();
+         |                                                                               ^
+       8 |     await page.getByRole('link', { name: 'List your property', exact: true }).nth(7).click();
+       9 |     await page.getByPlaceholder('First Name').click();
+      10 |   
+        at C:\Users\admin\Desktop\Playwright\ProjectZ\tests\locators.spec.ts:7:79
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\locators-test-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\locators-test-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\locators-test-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\locators-test-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\locators-test-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\locators-test-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\locators-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\locators-test-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\locators-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="GetByRole booking.com" classname="locators.spec.ts" time="14.593">
+<failure message="locators.spec.ts:38:5 GetByRole booking.com" type="FAILURE">
+<![CDATA[  [chromium] › locators.spec.ts:38:5 › GetByRole booking.com ───────────────────────────────────────
+
+    Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'List your property', exact: true }) resolved to 2 elements:
+        1) <a data-testid="header-custom-action-button" class="de576f5064 b46cd7aad7 e26a59bb37 dda427e6b5 acb3638563" href="https://join.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Av6f4soGwAIB0gIkZGFhM2ZiNTctMDM5MC00MGE5LWIyYWYtOTM1ZmZlZmFjYmEw2AIB4AIB&lang=en-us&sid=fb0b4a9a8122368379d2d7886e8f5533&utm_medium=frontend&utm_source=topbar">…</a> aka getByTestId('header-custom-action-button')
+        2) <a class="de576f5064 bef8628e61 b2067e75a6" href="https://join.booking.com/?aid=304142&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Av6f4soGwAIB0gIkZGFhM2ZiNTctMDM5MC00MGE5LWIyYWYtOTM1ZmZlZmFjYmEw2AIB4AIB&lang=en-us&sid=fb0b4a9a8122368379d2d7886e8f5533&utm_medium=frontend&utm_source=footer_menu">…</a> aka getByTestId('footer-group_partners').getByRole('link', { name: 'List your property' })
+
+    Call log:
+      - waiting for getByRole('link', { name: 'List your property', exact: true })
+
+
+      41 |     await expect(page.getByRole('link', { name: 'List your property', exact: true })).toBeVisible();
+      42 |     
+    > 43 |     await page.getByRole('link', { name: 'List your property', exact: true }).click();
+         |                                                                               ^
+      44 |
+      45 |     await page.getByPlaceholder('Where are you going?').click();
+      46 |
+        at C:\Users\admin\Desktop\Playwright\ProjectZ\tests\locators.spec.ts:43:79
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\locators-GetByRole-booking-com-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\locators-GetByRole-booking-com-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\locators-GetByRole-booking-com-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\locators-GetByRole-booking-com-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\locators-GetByRole-booking-com-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\locators-GetByRole-booking-com-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\locators-GetByRole-booking-com-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

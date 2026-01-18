@@ -1,0 +1,356 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - navigation [ref=e6]:
+      - generic [ref=e8]:
+        - link [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+        - button "Join 29,279,209 other listings already on Booking.com" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: Join 29,279,209 other listings already on Booking.com
+      - generic [ref=e14]:
+        - button "English (US)" [ref=e16] [cursor=pointer]
+        - generic [ref=e20]: Already a partner?
+        - link "Sign in" [ref=e21] [cursor=pointer]:
+          - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu&variant=2&lang=xu
+          - generic [ref=e22]: Sign in
+        - button "Help" [ref=e26] [cursor=pointer]:
+          - generic [ref=e27]: Help
+  - generic [ref=e29]:
+    - generic [ref=e30]: Scroll
+    - img [ref=e31]
+  - generic [ref=e42]:
+    - generic [ref=e43]:
+      - heading "List your apartment hotel vacation rental guest house bed & breakfast on Booking.com" [level=1] [ref=e44]:
+        - generic [ref=e47]:
+          - text: List your
+          - generic [ref=e49]:
+            - paragraph [ref=e50]: apartment
+            - paragraph [ref=e51]: hotel
+            - paragraph [ref=e52]: vacation rental
+            - paragraph [ref=e53]: guest house
+            - paragraph [ref=e54]: bed & breakfast
+          - text: on Booking.com
+      - heading "List on one of the world’s most downloaded travel apps to earn more, faster, and expand into new markets." [level=2] [ref=e55]
+    - generic [ref=e59]:
+      - generic [ref=e61]: Register for free
+      - list [ref=e62]:
+        - listitem [ref=e63]:
+          - img [ref=e65]
+          - generic [ref=e68]: 45% of hosts get their first booking within a week
+        - listitem [ref=e69]:
+          - img [ref=e71]
+          - generic [ref=e74]: Choose instant bookings or Request to Book
+        - listitem [ref=e75]:
+          - img [ref=e77]
+          - generic [ref=e80]: We'll facilitate payments for you
+      - separator [ref=e81]
+      - link "Get started now" [ref=e82] [cursor=pointer]:
+        - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+        - generic [ref=e83]: Get started now
+        - img [ref=e86]
+      - generic [ref=e88]:
+        - separator [ref=e89]
+        - generic [ref=e91]: Already started registration?
+        - link "Continue your registration" [ref=e92] [cursor=pointer]:
+          - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&hapcw=1&lang=xu
+          - generic [ref=e93]: Continue your registration
+  - generic [ref=e95]:
+    - generic [ref=e96]:
+      - generic [ref=e98]: Host worry-free. We’ve got your back
+      - generic [ref=e99]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: Your rental, your rules
+          - generic [ref=e104]:
+            - img [ref=e107]
+            - generic [ref=e110]:
+              - text: Accept or decline bookings with
+              - link "Request to Book" [ref=e111] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/108821?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e112]: Request to Book
+              - text: .
+          - generic [ref=e114]:
+            - img [ref=e117]
+            - generic [ref=e120]: Manage guests' expectations by setting up clear house rules.
+        - generic [ref=e122]:
+          - generic [ref=e123]: Get to know your guests
+          - generic [ref=e125]:
+            - img [ref=e128]
+            - generic [ref=e131]: Communicate with your guests before accepting their stay with pre-booking messaging.*
+          - generic [ref=e133]:
+            - img [ref=e136]
+            - generic [ref=e139]: Access guest travel history insights.
+        - generic [ref=e141]:
+          - generic [ref=e142]: Stay protected
+          - generic [ref=e144]:
+            - img [ref=e147]
+            - generic [ref=e150]:
+              - text: Up to €/$/£1 million liability protection against claims from guests and neighbors at no extra cost with
+              - link "Partner Liability Insurance" [ref=e151] [cursor=pointer]:
+                - /url: https://admin.booking.com/partner-liability-insurance.html?label=mkt123sc-6f59d02b-51f9-4cb4-b46a-06460bc1018f&sid=46cca3d352d0d013ba9c07aa18082f47&utm_source=joinapp&utm_medium=landing_page&aid=304142&lang=en-us
+                - generic [ref=e152]: Partner Liability Insurance
+          - generic [ref=e154]:
+            - img [ref=e157]
+            - generic [ref=e160]:
+              - text: Selection of
+              - link "damage protection" [ref=e161] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/2217?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e162]: damage protection
+              - text: options to choose from.
+    - link "Host with us today" [ref=e163] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e164]: Host with us today
+    - generic [ref=e166]: "*Available for guest bookings made on mobile apps. Web version coming soon."
+  - generic [ref=e168]:
+    - generic [ref=e169]:
+      - generic [ref=e171]: Take control of your finances with Payments by Booking.com
+      - generic [ref=e172]:
+        - generic [ref=e174]:
+          - img [ref=e177]
+          - generic [ref=e179]:
+            - generic [ref=e180]: Payments made easy
+            - generic [ref=e181]:
+              - text: We
+              - link "facilitate the payment process" [ref=e182] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/2132?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e183]: facilitate the payment process
+              - text: for you, freeing up your time to grow your business.
+        - generic [ref=e185]:
+          - img [ref=e188]
+          - generic [ref=e190]:
+            - generic [ref=e191]: Greater revenue security
+            - generic [ref=e192]: Whenever guests complete prepaid reservations at your property and pay online, you’re guaranteed payment.
+        - generic [ref=e194]:
+          - img [ref=e197]
+          - generic [ref=e199]:
+            - generic [ref=e200]: More control over your cash flow
+            - generic [ref=e201]: Choose payout method and timing based on regional availability.
+        - generic [ref=e203]:
+          - img [ref=e206]
+          - generic [ref=e208]:
+            - generic [ref=e209]: Daily payouts in select markets
+            - generic [ref=e210]: Get payouts faster! We’ll send your payouts 24 hours after guests check out.
+        - generic [ref=e212]:
+          - img [ref=e215]
+          - generic [ref=e217]:
+            - generic [ref=e218]: One-stop solution for multiple listings
+            - generic [ref=e219]:
+              - text: Save time managing finances with
+              - link "group invoicing" [ref=e220] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/2159?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e221]: group invoicing
+              - text: and
+              - link "reconciliation" [ref=e222] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/143761?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e223]: reconciliation
+              - text: .
+        - generic [ref=e225]:
+          - img [ref=e228]
+          - generic [ref=e230]:
+            - generic [ref=e231]: Reduced risk
+            - generic [ref=e232]:
+              - text: We help you stay compliant with regulatory changes and
+              - link "reduce the risk" [ref=e233] [cursor=pointer]:
+                - /url: https://partner.booking.com/en-us/node/83636?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+                - generic [ref=e234]: reduce the risk
+              - text: of fraud and chargebacks.
+    - link "Start earning today" [ref=e235] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e236]: Start earning today
+  - generic [ref=e238]:
+    - generic [ref=e240]:
+      - generic [ref=e242]: Simple to start and stay ahead
+      - generic [ref=e243]:
+        - generic [ref=e245]:
+          - generic [ref=e248]: Import your property details
+          - generic [ref=e249]: Seamlessly import your property information from other travel sites and avoid double-bookings with calendar sync.
+        - generic [ref=e251]:
+          - generic [ref=e254]: Start fast with review scores
+          - generic [ref=e255]: Your review scores from other travel sites are converted and displayed on your property page before your first Booking.com guests leave reviews.
+        - generic [ref=e257]:
+          - generic [ref=e260]: Stand out in the market
+          - generic [ref=e261]: The "New to Booking.com" label helps you stand out in our search results.
+    - link "Get started today" [ref=e262] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e263]: Get started today
+  - generic [ref=e266]:
+    - generic [ref=e269]:
+      - heading "Reach a unique global customer base" [level=3] [ref=e271]
+      - generic [ref=e272]:
+        - generic [ref=e274]:
+          - generic [ref=e276]: 1.8+ billion
+          - generic [ref=e278]: vacation rental guests since 2010.
+        - generic [ref=e280]:
+          - generic [ref=e282]: 1 in every 3
+          - generic [ref=e284]: room nights booked in 2024 was a vacation rental.
+        - generic [ref=e286]:
+          - generic [ref=e288]: 48% of nights
+          - generic [ref=e290]: booked were for international stays at the end of 2023.
+    - link "Reach new guests today" [ref=e291] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e292]: Reach new guests today
+  - generic [ref=e294]:
+    - generic [ref=e296]:
+      - heading "What hosts like you say" [level=3] [ref=e297]:
+        - generic [ref=e298]: What hosts like you say
+      - generic [ref=e299]:
+        - link "“I was able to list within 15 minutes, and no more than two hours later, I had my first booking!” Parley Rose UK-based host" [ref=e301] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/128867?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e304]:
+            - text: “I was able to list within 15 minutes, and no more than two hours later, I had my first booking!”
+            - generic [ref=e305]:
+              - generic "Parley Rose UK-based host" [ref=e306]
+              - generic [ref=e308]:
+                - generic [ref=e309]: Parley Rose
+                - generic [ref=e310]: UK-based host
+        - link "“Booking.com is the most straightforward [OTA] to work with. Everything is clear. It’s easy. And it frees us up to focus on the aspects that we can really add value to, like the guest experience.” Martin Fieldman Managing Director, Abodebed" [ref=e312] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/124491?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e315]:
+            - text: “Booking.com is the most straightforward [OTA] to work with. Everything is clear. It’s easy. And it frees us up to focus on the aspects that we can really add value to, like the guest experience.”
+            - generic [ref=e316]:
+              - generic "Martin Fieldman Managing Director, Abodebed" [ref=e317]
+              - generic [ref=e319]:
+                - generic [ref=e320]: Martin Fieldman
+                - generic [ref=e321]: Managing Director, Abodebed
+        - link "“Booking.com accounts for our largest share of guests and has helped get us where we are today.” Michel and Asja Owners of La Maison de Souhey" [ref=e323] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/124492?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e326]:
+            - text: “Booking.com accounts for our largest share of guests and has helped get us where we are today.”
+            - generic [ref=e327]:
+              - generic "Michel and Asja Owners of La Maison de Souhey" [ref=e328]
+              - generic [ref=e330]:
+                - generic [ref=e331]: Michel and Asja
+                - generic [ref=e332]: Owners of La Maison de Souhey
+        - link "“Travelers come to Charming Lofts from all over the world. Booking.com really helps with that. Unlike some other platforms, it's multinational and caters to a much larger audience. For me, that was a real game-changer.” Louis Gonzalez Charming Lofts, Los Angeles" [ref=e334] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/126520?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e337]:
+            - text: “Travelers come to Charming Lofts from all over the world. Booking.com really helps with that. Unlike some other platforms, it's multinational and caters to a much larger audience. For me, that was a real game-changer.”
+            - generic [ref=e338]:
+              - generic "Louis Gonzalez Charming Lofts, Los Angeles" [ref=e339]
+              - generic [ref=e341]:
+                - generic [ref=e342]: Louis Gonzalez
+                - generic [ref=e343]: Charming Lofts, Los Angeles
+        - link "“After joining Booking.com and setting up the listing, my occupancy went up significantly and bookings were coming in five to six months in advance.” Zoey Berghoff US-based host" [ref=e345] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/131469?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e348]:
+            - text: “After joining Booking.com and setting up the listing, my occupancy went up significantly and bookings were coming in five to six months in advance.”
+            - generic [ref=e349]:
+              - generic "Zoey Berghoff US-based host" [ref=e350]
+              - generic [ref=e352]:
+                - generic [ref=e353]: Zoey Berghoff
+                - generic [ref=e354]: US-based host
+        - link "“Getting started with Booking.com was super simple and took no time at all.” Shawn Ritzenthaler Owner of The Hollywood Hills Mansion" [ref=e356] [cursor=pointer]:
+          - /url: https://partner.booking.com/en-us/node/127911?utm_source=joinapp&utm_medium=landing_page&utm_content=link
+          - generic [ref=e359]:
+            - text: “Getting started with Booking.com was super simple and took no time at all.”
+            - generic [ref=e360]:
+              - generic "Shawn Ritzenthaler Owner of The Hollywood Hills Mansion" [ref=e361]
+              - generic [ref=e363]:
+                - generic [ref=e364]: Shawn Ritzenthaler
+                - generic [ref=e365]: Owner of The Hollywood Hills Mansion
+    - link "Join hosts like you" [ref=e366] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e367]: Join hosts like you
+  - generic [ref=e369]:
+    - generic [ref=e370]:
+      - heading "Your questions answered" [level=3] [ref=e372]
+      - generic [ref=e373]:
+        - generic [ref=e375]:
+          - separator [ref=e376]
+          - button "What happens if my property is damaged by a guest?" [ref=e378] [cursor=pointer]:
+            - generic [ref=e381]: What happens if my property is damaged by a guest?
+            - img [ref=e383]
+          - separator [ref=e385]
+        - generic [ref=e387]:
+          - separator [ref=e388]
+          - button "When will my property go online?" [ref=e390] [cursor=pointer]:
+            - generic [ref=e393]: When will my property go online?
+            - img [ref=e395]
+          - separator [ref=e397]
+      - generic [ref=e398]:
+        - text: Still have questions? Find answers to all your questions in our
+        - link "FAQ" [ref=e399] [cursor=pointer]:
+          - /url: https://join.booking.com/faq.html?aid=304142&continue=0&label=gen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&test=0&utm_medium=frontend&utm_source=footer_menu
+          - generic [ref=e400]: FAQ
+    - link "Start welcoming guests" [ref=e401] [cursor=pointer]:
+      - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+      - generic [ref=e402]: Start welcoming guests
+  - generic [ref=e405]:
+    - heading "Sign up and start welcoming guests today!" [level=2] [ref=e407]
+    - generic [ref=e411]:
+      - generic [ref=e413]: Register for free
+      - list [ref=e414]:
+        - listitem [ref=e415]:
+          - img [ref=e417]
+          - generic [ref=e420]: 45% of hosts get their first booking within a week
+        - listitem [ref=e421]:
+          - img [ref=e423]
+          - generic [ref=e426]: Choose instant bookings or Request to Book
+        - listitem [ref=e427]:
+          - img [ref=e429]
+          - generic [ref=e432]: We'll facilitate payments for you
+      - separator [ref=e433]
+      - link "Get started now" [ref=e434] [cursor=pointer]:
+        - /url: https://admin.booking.com/?page=%2Fredirect-to-property-page%3Flang%3Dxu%26utm_source%3Dfooter_menu%26utm_medium%3Dfrontend%26aid%3D304142%26origin%3Dlp%26new_account%3D1%26label%3Dgen173nr-10CAEoggI46AdIM1gEaGyIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Atif4soGwAIB0gIkNzM4NzRlMmItNjA0Ni00NzgzLTkzMGUtZTIwN2RmOTAxOGQz2AIB4AIB&variant=2&prompt=register&hapcw=1&lang=xu
+        - generic [ref=e435]: Get started now
+        - img [ref=e438]
+  - generic [ref=e441]:
+    - generic [ref=e442]:
+      - generic [ref=e443]:
+        - generic [ref=e445]: Discover
+        - list [ref=e446]:
+          - listitem [ref=e447]:
+            - link "Trust & Safety" [ref=e449] [cursor=pointer]:
+              - /url: https://join.booking.com/trust
+              - generic [ref=e450]: Trust & Safety
+      - generic [ref=e451]:
+        - generic [ref=e453]: Useful links
+        - list [ref=e454]:
+          - listitem [ref=e455]:
+            - link "Extranet" [ref=e457] [cursor=pointer]:
+              - /url: https://admin.booking.com/?lang=xu&utm_source=joinapp&utm_medium=joinapp-seo-pages
+              - generic [ref=e458]: Extranet
+          - listitem [ref=e459]:
+            - link "Pulse for Android" [ref=e461] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.booking.hotelmanager&hl=xu
+              - generic [ref=e462]: Pulse for Android
+          - listitem [ref=e463]:
+            - link "Pulse for iOS" [ref=e465] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/pulse-for-booking-com-partners/id992795726
+              - generic [ref=e466]: Pulse for iOS
+      - generic [ref=e467]:
+        - generic [ref=e469]: Help and communities
+        - list [ref=e470]:
+          - listitem [ref=e471]:
+            - link "Partner Help" [ref=e473] [cursor=pointer]:
+              - /url: https://partner.booking.com/en-us/node/19/?utm_content=19&utm_medium=footer&utm_source=joinapp
+              - generic [ref=e474]: Partner Help
+          - listitem [ref=e475]:
+            - link "Partner Community" [ref=e477] [cursor=pointer]:
+              - /url: https://partner.booking.com/en-us/node/27/?utm_content=27&utm_medium=footer&utm_source=joinapp
+              - generic [ref=e478]: Partner Community
+          - listitem [ref=e479]:
+            - link "How-to videos" [ref=e481] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/bookingpartners/videos
+              - generic [ref=e482]: How-to videos
+    - separator [ref=e483]
+    - generic [ref=e485]:
+      - generic [ref=e487]:
+        - link "About Us" [ref=e488] [cursor=pointer]:
+          - /url: https://booking.com/content/about.html?lang=xu
+          - generic [ref=e489]: About Us
+        - generic [ref=e490]: "|"
+        - link "Privacy & Cookie Statement" [ref=e491] [cursor=pointer]:
+          - /url: https://admin.booking.com/hotel/hoteladmin/privacy.html?lang=xu
+          - generic [ref=e492]: Privacy & Cookie Statement
+      - list [ref=e495]:
+        - listitem [ref=e496]:
+          - generic [ref=e497]:
+            - text: © Copyright
+            - link "Booking.com" [ref=e498] [cursor=pointer]:
+              - /url: https://booking.com/?lang=xu
+              - generic [ref=e499]: Booking.com
+            - text: "2026"
+```
