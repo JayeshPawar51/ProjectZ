@@ -170,4 +170,39 @@ test('New browser window', async ({ page, context }) => {
     
     await newWindow.close();
 });
+ test('Mouse actions demo github push', async ({ page }) => {
+  await page.goto('https://vinothqaacademy.com/mouse-event/');
+
+  //Page Scrolling
+    await page.mouse.wheel(0, 200);
+    //await page.waitForTimeout(2000);
+    //await page.mouse.wheel(0, -500);
+
+    //Mouse Hover
+    await page.getByText('Demo Sites').nth(1).hover();
+    //await page.waitForTimeout(20000);
+    // await page.mouse.move(300, 500);
+
+    //Drag and Drop
+    await page.getByText('Drag and Drop').click();
+    const source = await page.locator('#draggableElement');
+    const target = await page.locator('#droppableElement');
+    await source.dragTo(target);
     
+    
+    //await page.dragAndDrop('#draggableElement', '#droppableElement');
+    //await page.waitForTimeout(20000);
+
+    //Mouse Click
+    await page.getByTitle('Enter First Name').click();
+    await page.getByTitle('Enter First Name').fill('Jayesh Pawar');
+    
+    //Mouse Double Click
+    await page.locator('#dblclick').dblclick();
+    expect(await page.locator('#demo').textContent()).toBe('Double Click Action is Performed');
+
+    //Right Click
+    await page.locator('#rightclick').click({ button: 'right' });
+
+
+});   
